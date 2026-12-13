@@ -9,6 +9,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/index.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/index.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/index.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/index.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/index.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/index.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/index.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/index.html"/>
@@ -19,6 +22,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/index.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/index.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/index.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/index.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/index.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/index.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/index.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/index.html"/>
@@ -29,6 +35,48 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/index.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/index.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/index.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/index.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/index.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/index.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/index.html"/>
+  </url>
+  <url>
+    <loc>https://malapascuaislamaldita.com/de/index.html</loc>
+    <priority>1.00</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/index.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/index.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/index.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/index.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/index.html"/>
+  </url>
+  <url>
+    <loc>https://malapascuaislamaldita.com/it/index.html</loc>
+    <priority>1.00</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/index.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/index.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/index.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/index.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/index.html"/>
+  </url>
+  <url>
+    <loc>https://malapascuaislamaldita.com/pt/index.html</loc>
+    <priority>1.00</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/index.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/index.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/index.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/index.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/index.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/index.html"/>
@@ -39,6 +87,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/index.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/index.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/index.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/index.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/index.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/index.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/index.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/index.html"/>
@@ -49,6 +100,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/index.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/index.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/index.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/index.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/index.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/index.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/index.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/index.html"/>
@@ -59,6 +113,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/index.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/index.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/index.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/index.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/index.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/index.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/index.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/index.html"/>
@@ -71,6 +128,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/la-isla.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/the-island.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/l-ile.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/die-insel.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/l-isola.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/a-ilha.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/dao.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/shima.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/dweep.html"/>
@@ -81,6 +141,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/la-isla.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/the-island.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/l-ile.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/die-insel.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/l-isola.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/a-ilha.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/dao.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/shima.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/dweep.html"/>
@@ -91,6 +154,48 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/la-isla.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/the-island.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/l-ile.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/die-insel.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/l-isola.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/a-ilha.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/dao.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/shima.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/dweep.html"/>
+  </url>
+  <url>
+    <loc>https://malapascuaislamaldita.com/de/die-insel.html</loc>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/la-isla.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/the-island.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/l-ile.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/die-insel.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/l-isola.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/a-ilha.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/dao.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/shima.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/dweep.html"/>
+  </url>
+  <url>
+    <loc>https://malapascuaislamaldita.com/it/l-isola.html</loc>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/la-isla.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/the-island.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/l-ile.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/die-insel.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/l-isola.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/a-ilha.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/dao.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/shima.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/dweep.html"/>
+  </url>
+  <url>
+    <loc>https://malapascuaislamaldita.com/pt/a-ilha.html</loc>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/la-isla.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/the-island.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/l-ile.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/die-insel.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/l-isola.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/a-ilha.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/dao.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/shima.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/dweep.html"/>
@@ -101,6 +206,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/la-isla.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/the-island.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/l-ile.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/die-insel.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/l-isola.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/a-ilha.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/dao.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/shima.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/dweep.html"/>
@@ -111,6 +219,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/la-isla.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/the-island.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/l-ile.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/die-insel.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/l-isola.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/a-ilha.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/dao.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/shima.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/dweep.html"/>
@@ -121,6 +232,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/la-isla.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/the-island.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/l-ile.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/die-insel.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/l-isola.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/a-ilha.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/dao.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/shima.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/dweep.html"/>
@@ -133,6 +247,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/submarinismo.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/diving.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/plongee.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/tauchen.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/immersioni.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/mergulho.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/qian-shui.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/daibingu.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/gota-khori.html"/>
@@ -143,6 +260,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/submarinismo.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/diving.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/plongee.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/tauchen.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/immersioni.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/mergulho.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/qian-shui.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/daibingu.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/gota-khori.html"/>
@@ -153,6 +273,48 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/submarinismo.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/diving.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/plongee.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/tauchen.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/immersioni.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/mergulho.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/qian-shui.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/daibingu.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/gota-khori.html"/>
+  </url>
+  <url>
+    <loc>https://malapascuaislamaldita.com/de/tauchen.html</loc>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/submarinismo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/diving.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/plongee.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/tauchen.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/immersioni.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/mergulho.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/qian-shui.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/daibingu.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/gota-khori.html"/>
+  </url>
+  <url>
+    <loc>https://malapascuaislamaldita.com/it/immersioni.html</loc>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/submarinismo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/diving.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/plongee.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/tauchen.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/immersioni.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/mergulho.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/qian-shui.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/daibingu.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/gota-khori.html"/>
+  </url>
+  <url>
+    <loc>https://malapascuaislamaldita.com/pt/mergulho.html</loc>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/submarinismo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/diving.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/plongee.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/tauchen.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/immersioni.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/mergulho.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/qian-shui.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/daibingu.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/gota-khori.html"/>
@@ -163,6 +325,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/submarinismo.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/diving.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/plongee.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/tauchen.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/immersioni.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/mergulho.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/qian-shui.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/daibingu.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/gota-khori.html"/>
@@ -173,6 +338,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/submarinismo.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/diving.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/plongee.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/tauchen.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/immersioni.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/mergulho.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/qian-shui.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/daibingu.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/gota-khori.html"/>
@@ -183,6 +351,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/submarinismo.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/diving.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/plongee.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/tauchen.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/immersioni.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/mergulho.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/qian-shui.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/daibingu.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/gota-khori.html"/>
@@ -195,6 +366,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/contact.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/contact.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/contact.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/contact.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/contact.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/contact.html"/>
@@ -205,6 +379,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/contact.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/contact.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/contact.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/contact.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/contact.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/contact.html"/>
@@ -215,6 +392,48 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/contact.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/contact.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/contact.html"/>
+  </url>
+  <url>
+    <loc>https://malapascuaislamaldita.com/de/contact.html</loc>
+    <priority>0.50</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/contact.html"/>
+  </url>
+  <url>
+    <loc>https://malapascuaislamaldita.com/it/contact.html</loc>
+    <priority>0.50</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/contact.html"/>
+  </url>
+  <url>
+    <loc>https://malapascuaislamaldita.com/pt/contact.html</loc>
+    <priority>0.50</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/contact.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/contact.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/contact.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/contact.html"/>
@@ -225,6 +444,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/contact.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/contact.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/contact.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/contact.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/contact.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/contact.html"/>
@@ -235,6 +457,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/contact.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/contact.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/contact.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/contact.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/contact.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/contact.html"/>
@@ -245,6 +470,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/contact.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/contact.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/contact.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/contact.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/contact.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/contact.html"/>
@@ -257,6 +485,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/el-autor.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/the-author.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/l-auteur.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/der-autor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/l-autore.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/o-autor.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/zuo-zhe.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/chosha.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/lekhak.html"/>
@@ -267,6 +498,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/el-autor.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/the-author.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/l-auteur.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/der-autor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/l-autore.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/o-autor.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/zuo-zhe.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/chosha.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/lekhak.html"/>
@@ -277,6 +511,48 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/el-autor.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/the-author.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/l-auteur.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/der-autor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/l-autore.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/o-autor.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/zuo-zhe.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/chosha.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/lekhak.html"/>
+  </url>
+  <url>
+    <loc>https://malapascuaislamaldita.com/de/der-autor.html</loc>
+    <priority>0.70</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/el-autor.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/the-author.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/l-auteur.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/der-autor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/l-autore.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/o-autor.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/zuo-zhe.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/chosha.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/lekhak.html"/>
+  </url>
+  <url>
+    <loc>https://malapascuaislamaldita.com/it/l-autore.html</loc>
+    <priority>0.70</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/el-autor.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/the-author.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/l-auteur.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/der-autor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/l-autore.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/o-autor.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/zuo-zhe.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/chosha.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/lekhak.html"/>
+  </url>
+  <url>
+    <loc>https://malapascuaislamaldita.com/pt/o-autor.html</loc>
+    <priority>0.70</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/el-autor.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/the-author.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/l-auteur.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/der-autor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/l-autore.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/o-autor.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/zuo-zhe.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/chosha.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/lekhak.html"/>
@@ -287,6 +563,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/el-autor.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/the-author.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/l-auteur.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/der-autor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/l-autore.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/o-autor.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/zuo-zhe.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/chosha.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/lekhak.html"/>
@@ -297,6 +576,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/el-autor.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/the-author.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/l-auteur.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/der-autor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/l-autore.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/o-autor.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/zuo-zhe.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/chosha.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/lekhak.html"/>
@@ -307,8 +589,12 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://malapascuaislamaldita.com/es/el-autor.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://malapascuaislamaldita.com/en/the-author.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://malapascuaislamaldita.com/fr/l-auteur.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://malapascuaislamaldita.com/de/der-autor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://malapascuaislamaldita.com/it/l-autore.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://malapascuaislamaldita.com/pt/o-autor.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://malapascuaislamaldita.com/zh/zuo-zhe.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://malapascuaislamaldita.com/ja/chosha.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://malapascuaislamaldita.com/hi/lekhak.html"/>
   </url>
+
 </urlset>
